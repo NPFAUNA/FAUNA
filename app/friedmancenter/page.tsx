@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
@@ -128,10 +129,6 @@ const specialRecognitionLogos: {
   {
     text: "Eric Arender",
     alt: "Eric Arender",
-  },
-  {
-    src: "/special-recognition/jcla.png",
-    alt: "JCLA Studios",
   },
   {
     src: "/special-recognition/lg.jpg",
