@@ -42,6 +42,3 @@ const programs = [
   },
   {
     icon: Truck,
-
-
-
